@@ -2,7 +2,7 @@
 
 // In a real production build, this would point to the deployed Render backend URL.
 // We default to the relative host or a fallback, making it easy to swap in production.
-const RENDER_BACKEND_URL = 'https://socialshield-backend.onrender.com'; // Production URL
+const RENDER_BACKEND_URL = 'https://social-shield-app-backend.onrender.com'; // Production URL
 const LOCAL_BACKEND_URL = 'http://localhost:5000';
 
 export const getBaseUrl = (): string => {
